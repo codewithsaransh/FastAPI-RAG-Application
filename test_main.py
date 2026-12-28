@@ -1,7 +1,11 @@
+import os
+
+# Set dummy API key for testing
+os.environ["GOOGLE_API_KEY"] = "dummy-test-api-key"
+
 import pytest
 from fastapi.testclient import TestClient
 import main
-
 
 client = TestClient(main.app)
 
