@@ -87,3 +87,5 @@ rag_chain = {
 def ask_question(req:QueryRequest):
     answer=rag_chain.invoke(req.question)
     return AnswerRespose(status="success 200",result=answer)
+
+    print("hello")
