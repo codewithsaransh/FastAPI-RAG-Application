@@ -4,7 +4,7 @@
 
 This project is a simple Retrieval-Augmented Generation (RAG) application that allows users to ask questions based on the content of a PDF document.
 
-It uses LangChain for building the RAG pipeline, HuggingFace for generating embeddings, an InMemory Vector Store for storing document embeddings, and Google Gemini as the LLM for generating answers.
+It uses LangChain for building the RAG pipeline, HuggingFace for generating embeddings, an InMemory Vector Store for storing document embeddings, and Google Gemini as the LLM for generating answers..
 
 ## Features
 
